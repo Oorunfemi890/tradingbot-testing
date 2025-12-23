@@ -1,0 +1,5 @@
+{
+  "name": "Copy of TradeSignal Sentinel",
+  "description": "A high-performance multi-tenant Telegram signal trading bot with Gemini-powered signal parsing, automated risk management, and intelligent position scaling.",
+  "requestFramePermissions": []
+}
